@@ -125,7 +125,7 @@ Coming soon...
 ## Notes
 The sideloader doesn't seem to keep track of zipmods per se, but rather loads the metadata into lists of manifests, asset bundles, migration data, ID conflict resolution data, head presets, face skins, and PNG files associated with mods.
 
-I am currently unsure how these are tied together for each zipmod. It may use a dictionary that maps GUID to `ZipmodInfo` objects.
+I am currently unsure how these are tied together for each zipmod. It may use a dictionary that maps the slot number to `ZipmodInfo` objects.
 
 The sideloader also keeps a cache of zipmod information at `BepInEx/cache` and will not load directly from zipmods that are cached.
 
