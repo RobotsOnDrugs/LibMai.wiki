@@ -14,7 +14,80 @@ There is only one manifest and it is located at the root of the archive and must
 
 Manifests may contain a standard XML header such as `<?xml version="1.0" encoding="utf-8" standalone="no"?>`.
 ### Manifest format
-Coming soon...
+\<Incomplete\>
+
+
+Head mods, shaders, and uncensors contain metadata in the manifest.
+
+Example minimal manifest:
+```xml
+<manifest schema-ver="1">
+  <guid>com.75.analplug</guid>
+  <name>[75] Anal plug</name>
+  <version>0.0.2</version>
+  <author>75</author>
+  <description></description>
+  <website></website>
+  <game></game>
+</manifest>
+```
+Example head mod manifest:
+```xml
+<manifest schema-ver="1">
+  <guid>[DBLin].FF7R Tifa</guid>
+  <name>Tifa Lockhart</name>
+  <version>1.0</version>
+  <author>DBLin</author>
+  <description>FF7R Tifa Head mod</description>
+  <website>https://www.patreon.com/DBLin</website>
+  <game>hs2</game>
+  <headPresetInfo preset="preset_head_01">
+    <headID>180</headID>
+    <headGUID>[DBLin].FF7R Tifa</headGUID>
+    <skinGUID>[DBLin].FF7R Tifa</skinGUID>
+    <detailGUID></detailGUID>
+    <eyebrowGUID></eyebrowGUID>
+    <pupil1GUID></pupil1GUID>
+    <pupil2GUID></pupil2GUID>
+    <black1GUID></black1GUID>
+    <black2GUID></black2GUID>
+    <hlGUID></hlGUID>
+    <eyelashesGUID>[DBLin].FF7R Tifa</eyelashesGUID>
+    <moleGUID></moleGUID>
+    <eyeshadowGUID>[DBLin].FF7R Tifa</eyeshadowGUID>
+    <cheekGUID></cheekGUID>
+    <lipGUID>[DBLin].FF7R Tifa</lipGUID>
+    <paint1GUID></paint1GUID>
+    <paint2GUID></paint2GUID>
+    <layout1GUID></layout1GUID>
+    <layout2GUID></layout2GUID>
+  </headPresetInfo>
+  <faceSkinInfo skinID="180" headID="180" headGUID="[DBLin].FF7R Tifa" />
+  <faceSkinInfo skinID="181" headID="180" headGUID="[DBLin].FF7R Tifa" />
+  <Head_Bundle_Redirect Path="chara/mm_base_Tifa.unity3d" Slot="180" />
+</manifest>
+```
+Example uncensor manifest:
+```xml
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<manifest schema-ver="1">
+	<guid>mikke.puffybeaver</guid>
+	<version>1.0</version>
+	<author>Mikke</author>
+	<description>Puffy uncensor for Beaver</description>
+	<website>www.disney.com</website>
+	<KK_UncensorSelector>		
+		<body>
+			<guid>mikke.puffybeaver</guid>
+			<displayName>Puffy Beaver</displayName>
+			<sex>Female</sex>
+			<oo_base>
+				<file>chara/PuffyBeaver01.unity3d</file>				
+			</oo_base>
+		</body>	
+	</KK_UncensorSelector>
+</manifest>
+```
 <br />
 <br />
 
@@ -60,3 +133,8 @@ The sideloader also keeps a cache of zipmod information at `BepInEx/cache` and w
 - Some basic information on how to create a zipmod: https://github.com/IllusionMods/BepisPlugins/wiki
 - The sideloader source code for the main sideload logic: https://github.com/IllusionMods/BepisPlugins/tree/master/src/Core_Sideloader
 - The sideloader source code specifically for the `ZipmodInfo` class: https://github.com/IllusionMods/BepisPlugins/blob/master/src/Core_Sideloader/Core.Sideloader.ZipmodInfo.cs
+
+## To do
+- Complete manifest format
+- Complete metadata format with examples
+- Investigate mods with dependencies listed in the manifest that are spread across multiple zipmod files (e.g., Hooh's corridor map set)
