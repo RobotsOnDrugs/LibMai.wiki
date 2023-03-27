@@ -26,7 +26,7 @@ This header outlines the position of all the data objects contained in the card.
 - `BlockHeader` MessagePack object containing a list of information objects for object data stored in the card
   - `string` Name of the object type
   - `Version` Version of the object type which is constant for each type and it must match the constant to be considered valid
-    - See the `AiCharaCardDefinitions` record at https://github.com/RobotsOnDrugs/IllusionCardManager/blob/master/LibMai/AI/Cards/AiCharaCardDefinitions.cs for these constants
+    - See the `AiCharaCardDefinitions` record at https://github.com/RobotsOnDrugs/LibMai/blob/master/LibMai/AI/Cards/AiCharaCardDefinitions.cs for these constants
   - `long` The byte offset of the object
   - `long` The size in bytes of the object
 
