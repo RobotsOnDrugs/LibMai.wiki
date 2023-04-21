@@ -32,7 +32,7 @@ This header outlines the position of all the data objects contained in the card.
 
 AI/HS2 Character objects
 =
-#### `string` "Custom"
+> `string` "Custom"
  - Face
    - `Version` version
    - `float[]` shapeValueFace
